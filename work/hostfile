@@ -1,0 +1,4 @@
+# 3-node Docker cluster, 2 slots per node = 6 ranks in total
+node0 slots=2
+node1 slots=2
+node2 slots=2

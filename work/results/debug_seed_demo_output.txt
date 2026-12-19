@@ -1,0 +1,12 @@
+mode=naive ranks=4 sims/run=40,000 replications=400
+replications where all ranks returned identical partial sums: 400/400
+mean reported standard error : 0.07353
+RMS actual error vs BS       : 0.15234
+95% CI coverage of BS price  : 270/400 = 67.5%
+
+mode=spawn ranks=4 sims/run=40,000 replications=400
+replications where all ranks returned identical partial sums: 0/400
+mean reported standard error : 0.07359
+RMS actual error vs BS       : 0.07590
+95% CI coverage of BS price  : 378/400 = 94.5%
+

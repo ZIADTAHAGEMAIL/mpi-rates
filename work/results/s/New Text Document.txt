@@ -1,0 +1,32 @@
+=== SERIAL Monte Carlo European call ===
+Paths simulated        : 10,000,000
+Monte Carlo price      : 10.450276
+Black-Scholes price    : 10.450584
+Absolute error         : 0.000307
+Standard error         : 0.004654
+95% confidence interval: [10.441156, 10.459397]
+Black-Scholes inside CI: YES
+Execution time         : 0.5642 s
+Paths per second       : 17,723,972
+student@node0:~/work$ mpirun -n 4 python3 distributed.py --sims 10000000
+=== MPI Monte Carlo European call (4 ranks) ===
+Paths simulated        : 10,000,000
+Monte Carlo price      : 10.450334
+Black-Scholes price    : 10.450584
+Absolute error         : 0.000250
+Standard error         : 0.004653
+95% confidence interval: [10.441214, 10.459454]
+Black-Scholes inside CI: YES
+Execution time         : 0.2293 s
+Paths per second       : 43,610,115
+Option valuations / s  : 4.3610
+
+
+
+
+////////////////////////////////////
+
+N=    10,000: mean|err|=0.12694 mean SE=0.14779 coverage=8/10
+N=   100,000: mean|err|=0.05167 mean SE=0.04655 coverage=9/10
+N= 1,000,000: mean|err|=0.00948 mean SE=0.01471 coverage=10/10
+N=10,000,000: mean|err|=0.00312 mean SE=0.00465 coverage=10/10

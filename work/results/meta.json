@@ -1,0 +1,19 @@
+{
+  "params": {
+    "s0": 100.0,
+    "k": 100.0,
+    "r": 0.05,
+    "sigma": 0.2,
+    "t": 1.0
+  },
+  "sims": 50000000,
+  "trials": 5,
+  "bs_price": 10.450583572185565,
+  "cpu_count": 16,
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "mpi_flavor": "openmpi",
+  "hostfile": null,
+  "conv_ranks": 3,
+  "date": "2026-12-16 16:22:17"
+}
